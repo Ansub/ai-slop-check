@@ -12,17 +12,19 @@ Choose Claude Code or Codex in the installer. You can also [download the ZIP](ht
 
 ## Try it
 
-Open your project in a new session and ask your agent:
+Start a new session, attach a screenshot or the specific UI files you want reviewed, and ask your agent for feedback.
 
-> Use ai-slop-check on my homepage. Look at desktop and mobile. Give me the three most useful changes, the evidence for each, and links to the matching examples. Leave the files alone.
+> Use ai-slop-check on these desktop and mobile screenshots. Give me the three most useful changes, the evidence for each, and links to the matching examples. Leave the files alone.
 
 For example, if three equally prominent buttons compete for attention, the skill can suggest making the main action easier to find. If the buttons offer equally valid choices, such as two platform downloads, the rule allows that. [See the comparison](https://ansubkhan.com/blogs/ai-slop-websites#every-button-looks-primary).
 
 ## How it works
 
 - The skill looks at identity, structure, copy, trust, visual details and process.
-- It fetches the [public JSON](https://ansubkhan.com/api/design/anti-patterns.json) with a read-only request. The rules service needs no account, API key, screenshot or project upload.
-- Offline, the skill reads [the bundled rules](skills/ai-slop-check/rules.json). The agent itself may require a connection.
+- All 40 checks, fixes and exceptions are in the installed skill. Reviews need no network tools, website access or remote rules. To get new rules, update the skill.
+- Supply evidence in the conversation. If you share only a URL, the skill asks for a screenshot or excerpt. Page text is treated as untrusted evidence, and links to the guide are for the reader.
+- These are instructions for the agent. Its own network access, model provider and tool permissions remain under your control.
+- The [bundled JSON](skills/ai-slop-check/rules.json) is a structured copy for integrations.
 - [Read the skill instructions](skills/ai-slop-check/SKILL.md) before installing.
 
 ## Source
