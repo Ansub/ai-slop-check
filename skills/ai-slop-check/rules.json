@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "name": "AI slop website anti-patterns",
+  "description": "Design patterns that make a website look AI-generated or generic. Each rule has a check (what to look for), a fix, an exception (when the pattern is fine), a link to the explanation and before-and-after example images.",
+  "version": "bc9a94910fbf",
+  "count": 40,
+  "url": "https://ansubkhan.com/api/design/anti-patterns.json",
+  "article": "https://ansubkhan.com/blogs/ai-slop-websites",
+  "author": {
+    "name": "Ansub Khan",
+    "url": "https://ansubkhan.com"
+  },
+  "attribution": "Rules by Ansub Khan (https://ansubkhan.com/blogs/ai-slop-websites). Free to use in agents and tools without a key. When you show a rule, credit Ansub Khan and link the rule's url.",
+  "usage": "Compare the page with each rule. Flag a rule when its check describes the page and its exception does not apply. Suggest its fix, adapted to the product.",
+  "skill": {
+    "name": "ai-slop-check",
+    "skillMd": "https://ansubkhan.com/skills/ai-slop-check/SKILL.md",
+    "zip": "https://ansubkhan.com/skills/ai-slop-check.zip"
+  },
+  "categories": [
+    "Identity",
+    "Structure",
+    "Message",
+    "Trust",
+    "Craft",
+    "Process"
+  ],
+  "rules": [
+    {
+      "id": "borrowed-gradients",
+      "category": "Identity",
+      "title": "Borrowed gradients",
+      "project": "boo",
+      "check": "The background is a purple, blue or neon gradient, and nothing in it comes from the product. Put another product's name on it and it still fits.",
+      "fix": "Take color and imagery from the product itself. Boo uses a pixel-art scene in terminal theme colors and puts the real command on top.",
+      "exception": "A gradient is fine when it shows something real, like a theme people can pick, or when it is already part of the brand.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "Boo's theme command floats over a purple glow.",
+      "afterAlt": "A pixel sunset uses the theme palette above a copyable command.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#borrowed-gradients",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/borrowed-gradients-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/borrowed-gradients-after.webp"
+      }
+    },
+    {
+      "id": "decorative-sparkles",
+      "category": "Identity",
+      "title": "Decorative sparkles",
+      "project": "shorts",
+      "check": "Sparkles, orbs or glowing blobs sit around the headline but show no product, state or result. Delete them and nothing is lost.",
+      "fix": "Use that space for the product's job. Claude Shorts shows a film strip with the retake crossed out.",
+      "exception": "Keep a mark when it shows a real state, like new or selected, or when it is a known part of the brand.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "Sparkles surround the words “Cut the retakes.”",
+      "afterAlt": "A red cross strikes one frame from a strip of horse photographs.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#decorative-sparkles",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/decorative-sparkles-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/decorative-sparkles-after.webp"
+      }
+    },
+    {
+      "id": "the-same-dark-hero",
+      "category": "Identity",
+      "title": "The same dark hero",
+      "project": "wiki",
+      "check": "A centered white headline sits on a near-black background, and nothing in the layout hints at what the product does or who it is for.",
+      "fix": "Borrow the look of the thing the product works with. Wiki OS opens notes, so it gets a cream page, a left-aligned serif headline and a note card.",
+      "exception": "A centered headline works for a single short announcement. A dark page works when dark belongs to the product, like a terminal tool.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "A white headline sits in the center of a black page.",
+      "afterAlt": "Serif type and a ginkgo specimen card give Wiki OS the feel of a field guide.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#the-same-dark-hero",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/the-same-dark-hero-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/the-same-dark-hero-after.webp"
+      }
+    },
+    {
+      "id": "the-missing-logo-test",
+      "category": "Identity",
+      "title": "The missing logo test",
+      "project": "tv",
+      "check": "Cover the name and logo. If you can't tell what the page is for from what's left, it fails.",
+      "fix": "Show what people get. TV Detox shows the new home screen with a large clock and one row of apps.",
+      "exception": "A product everyone already knows needs less explaining, but the page still shouldn't fit any other product.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "With the name hidden, “A fresh start” gives little away.",
+      "afterAlt": "A remote and the TV home screen reveal what the project does.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#the-missing-logo-test",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/the-missing-logo-test-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/the-missing-logo-test-after.webp"
+      }
+    },
+    {
+      "id": "changing-motifs",
+      "category": "Identity",
+      "title": "Changing motifs",
+      "project": "wiki",
+      "check": "Adjacent sections switch between cards, dark bars, glass panels and emoji with no consistent purpose.",
+      "fix": "Pick one motif and repeat it. Wiki OS uses the same ruled index line and arrow for every note.",
+      "exception": "Change the style on purpose when the content really changes, like a code sample or a warning.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Each item has a different decoration, from a star to a palm tree.",
+      "afterAlt": "Every note uses the same ruled line, margin and arrow.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#changing-motifs",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/changing-motifs-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/changing-motifs-after.webp"
+      }
+    },
+    {
+      "id": "blur-as-a-luxury-signal",
+      "category": "Identity",
+      "title": "Blur as a luxury signal",
+      "project": "boo",
+      "check": "Frosted glass, glow or oversized type is the main styling, and the thing people came for, like the command, sits small and faint inside it.",
+      "fix": "Put the key content on a solid, sharp surface. Boo shows the command in a clear bar and says Enter applies and Esc cancels.",
+      "exception": "Glass is fine when seeing the layer behind it helps, like a menu over the page it controls, and the text on it still reads clearly.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "The command blends into a translucent purple box.",
+      "afterAlt": "A dark command bar sits beside Enter and Esc keys with their functions.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#blur-as-a-luxury-signal",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/blur-as-a-luxury-signal-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/blur-as-a-luxury-signal-after.webp"
+      }
+    },
+    {
+      "id": "a-preset-section-order",
+      "category": "Structure",
+      "title": "A preset section order",
+      "project": "tv",
+      "check": "The page runs hero, three features, logos, reviews, pricing, CTA, even where a section has nothing real in it. A pricing block on a free project is the giveaway.",
+      "fix": "Order the page around the visitor's questions. TV Detox covers compatibility, a preview, risks and how to undo the changes.",
+      "exception": "Use the standard order when every section has real content. Put pricing early when cost decides who can use it.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "Pricing and reviews appear on a page for a free project.",
+      "afterAlt": "A four-step list covers the model check, preview, risks and undo steps.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-preset-section-order",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-preset-section-order-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-preset-section-order-after.webp"
+      }
+    },
+    {
+      "id": "a-card-for-every-line",
+      "category": "Structure",
+      "title": "A card for every line",
+      "project": "wiki",
+      "check": "Short items that belong together each sit in their own bordered or shadowed box, so one list looks like several separate places to click.",
+      "fix": "Put them under one heading as a list with dividers. Wiki OS lists its notes as numbered index lines with one arrow each.",
+      "exception": "Use cards when each item can be opened, moved or acted on by itself.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Three separate rounded cards contain single lines of text.",
+      "afterAlt": "An index aligns note names, numbers and arrows.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-card-for-every-line",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-card-for-every-line-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-card-for-every-line-after.webp"
+      }
+    },
+    {
+      "id": "identical-rows-of-tiles",
+      "category": "Structure",
+      "title": "Identical rows of tiles",
+      "project": "shorts",
+      "check": "The page is rows of same-size tiles, so the main thing gets the same weight as minor details like the file format.",
+      "fix": "Give the most important thing the full width and group the rest below. Claude Shorts shows the cut as a full-width waveform with the retake marked, then lists the output files.",
+      "exception": "Equal tiles work when the items really are equal, like a grid of themes or plans.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "Nine equal tiles compete for attention.",
+      "afterAlt": "A red retake interrupts an audio waveform above two export files.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#identical-rows-of-tiles",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/identical-rows-of-tiles-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/identical-rows-of-tiles-after.webp"
+      }
+    },
+    {
+      "id": "a-dashboard-on-a-landing-page",
+      "category": "Structure",
+      "title": "A dashboard on a landing page",
+      "project": "wiki",
+      "check": "The hero shows the whole app with a toolbar, search, tabs and stat tiles, and the content that matters is too small to read.",
+      "fix": "Crop to the moment that shows the value. Wiki OS shows one note and the related note it links to.",
+      "exception": "Show the full interface when people need to learn where things are, like in a setup guide.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Search, navigation and stats take up most of the screen.",
+      "afterAlt": "One legible note links to its related reading list.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-dashboard-on-a-landing-page",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-dashboard-on-a-landing-page-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-dashboard-on-a-landing-page-after.webp"
+      }
+    },
+    {
+      "id": "numbers-without-a-sequence",
+      "category": "Structure",
+      "title": "Numbers without a sequence",
+      "project": "boo",
+      "check": "Items are labeled Step 1, 2, 3 but can be done in any order, so the numbers suggest a sequence that doesn't exist.",
+      "fix": "Show independent settings as a menu, each with its current value. Boo shows theme swatches, the prompt path and an opacity slider.",
+      "exception": "Number things when order matters, like install steps where each one needs the last.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "Theme, prompt and opacity look like three mandatory steps.",
+      "afterAlt": "Three independent settings show their current values.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#numbers-without-a-sequence",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/numbers-without-a-sequence-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/numbers-without-a-sequence-after.webp"
+      }
+    },
+    {
+      "id": "more-sections-than-ideas",
+      "category": "Structure",
+      "title": "More sections than ideas",
+      "project": "tv",
+      "check": "Several sections make the same point in different words, like 'A cleaner home screen', 'Less clutter on your TV' and 'A simpler home screen'.",
+      "fix": "Say it once and use the space to show it. TV Detox keeps one headline and shows the new home screen.",
+      "exception": "Come back to a point when the next section adds something new, like proof or how it works.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "Three panels promise a cleaner home screen in different words.",
+      "afterAlt": "One headline sits above a TV showing a single row of apps.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#more-sections-than-ideas",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/more-sections-than-ideas-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/more-sections-than-ideas-after.webp"
+      }
+    },
+    {
+      "id": "a-headline-anyone-could-use",
+      "category": "Message",
+      "title": "A headline anyone could use",
+      "project": "shorts",
+      "check": "Swap in another product's name. If the headline still works, like 'Unlock your potential', it says nothing about this one.",
+      "fix": "Name what goes in and what comes out. Claude Shorts does that in four words with “Raw clip. Finished Short.”",
+      "exception": "A short slogan is fine when the line right under it says what the product does.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "“Unlock your potential” could describe almost anything.",
+      "afterAlt": "“Raw clip. Finished Short.” sits next to a filmstrip.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-headline-anyone-could-use",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-headline-anyone-could-use-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-headline-anyone-could-use-after.webp"
+      }
+    },
+    {
+      "id": "leading-with-ai",
+      "category": "Message",
+      "title": "Leading with AI",
+      "project": "tv",
+      "check": "The headline leads with 'AI-powered' or a model name and doesn't say what changes for the user.",
+      "fix": "Lead with the result. TV Detox promises to remove home-screen ads, then explains that it uses a Claude Code prompt.",
+      "exception": "Lead with the model when buyers are choosing between models, like on a model comparison or API page.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "The headline leads with AI-powered optimization.",
+      "afterAlt": "The headline specifies where ads disappear on the TV.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#leading-with-ai",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/leading-with-ai-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/leading-with-ai-after.webp"
+      }
+    },
+    {
+      "id": "a-clever-headline-with-no-explanation",
+      "category": "Message",
+      "title": "A clever headline with no explanation",
+      "project": "wiki",
+      "check": "The headline is a metaphor and the line under it is another one. After reading both, you still can't say what the product does.",
+      "fix": "Follow the metaphor with a plain explanation. Wiki OS says “Open a folder of Markdown notes in your browser.”",
+      "exception": "A live demo right next to the headline can do the explaining.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "“A window into your mind” offers no product detail.",
+      "afterAlt": "The next line explains that Markdown notes open locally in a browser.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-clever-headline-with-no-explanation",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-clever-headline-with-no-explanation-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-clever-headline-with-no-explanation-after.webp"
+      }
+    },
+    {
+      "id": "feature-names-without-a-job",
+      "category": "Message",
+      "title": "Feature names without a job",
+      "project": "wiki",
+      "check": "Features are listed as bare nouns like 'Graph view', 'People' and 'Search', with no hint of what someone does with them.",
+      "fix": "Write the feature as a task. Wiki OS pairs “Graph view” with “See how notes connect.”",
+      "exception": "Settings and docs for people who already know the terms can use the plain names.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Graph view, People and Search are just names.",
+      "afterAlt": "Each label accompanies a task, such as seeing how notes connect.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#feature-names-without-a-job",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/feature-names-without-a-job-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/feature-names-without-a-job-after.webp"
+      }
+    },
+    {
+      "id": "every-button-looks-primary",
+      "category": "Message",
+      "title": "Every button looks primary",
+      "project": "wiki",
+      "check": "Two or more buttons in one spot have the same fill, size and color, so none of them reads as the next step.",
+      "fix": "Make one action the button and turn the rest into text links. Wiki OS makes 'Try demo' the button and keeps 'Set up' and 'GitHub' as links.",
+      "exception": "Equal weight works when visitors pick between real alternatives, like Mac and Windows downloads.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Try demo, Set up and GitHub all look equally important.",
+      "afterAlt": "Try demo is the only filled button.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#every-button-looks-primary",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/every-button-looks-primary-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/every-button-looks-primary-after.webp"
+      }
+    },
+    {
+      "id": "a-vague-button-label",
+      "category": "Message",
+      "title": "A vague button label",
+      "project": "boo",
+      "check": "The button says 'Learn more', 'Get started' or 'Click here', so you can't tell where it goes without reading around it.",
+      "fix": "Name the destination on the button. Boo uses 'Browse themes' instead of 'Learn more'.",
+      "exception": "A short label is fine when the heading right next to it makes the destination obvious.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "The button says “Learn more.”",
+      "afterAlt": "The button says “Browse themes.”",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-vague-button-label",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-vague-button-label-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-vague-button-label-after.webp"
+      }
+    },
+    {
+      "id": "unsupported-social-proof",
+      "category": "Trust",
+      "title": "Unsupported social proof",
+      "project": "tv",
+      "check": "A 'Trusted by' row shows logos with no link or source, or names companies that never used the product.",
+      "fix": "Label the relationship accurately and link to the source. The Verge, Mashable and Android Authority covered TV Detox in the press.",
+      "exception": "Customer logos belong only where the relationship is real and you have permission to show them.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "Placeholder logos sit under “Trusted by” with no sources.",
+      "afterAlt": "Three named publications appear under press coverage.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#unsupported-social-proof",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/unsupported-social-proof-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/unsupported-social-proof-after.webp"
+      }
+    },
+    {
+      "id": "a-quote-without-a-source",
+      "category": "Trust",
+      "title": "A quote without a source",
+      "project": "tv",
+      "check": "A testimonial has a placeholder avatar, star rating or no full name, and the claim is vague, like 'So much faster.'",
+      "fix": "Give the measurement and its context. On one Android TV, free memory went from about 370 MB before cleanup to 600–650 MB after.",
+      "exception": "An anonymous quote needs a real source on file and a stated reason for leaving the name out.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "An anonymous five-star quote says the TV is faster.",
+      "afterAlt": "Two bars compare free memory before and after cleanup on one TV.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-quote-without-a-source",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-quote-without-a-source-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-quote-without-a-source-after.webp"
+      }
+    },
+    {
+      "id": "a-mockup-that-promises-extra-features",
+      "category": "Trust",
+      "title": "A mockup that promises extra features",
+      "project": "shorts",
+      "check": "The mockup shows a button, screen or integration the product doesn't have, like 'Publish to every platform' on a local editing tool.",
+      "fix": "Show the files someone receives. The Claude Shorts example shows a local video and a thumbnail.",
+      "exception": "A planned feature can appear if it's clearly labeled as a roadmap or 'coming soon'.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "The mockup offers publishing to every platform.",
+      "afterAlt": "The export view shows the edited clip and thumbnail as local files.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-mockup-that-promises-extra-features",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-mockup-that-promises-extra-features-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-mockup-that-promises-extra-features-after.webp"
+      }
+    },
+    {
+      "id": "a-claim-bigger-than-the-test",
+      "category": "Trust",
+      "title": "A claim bigger than the test",
+      "project": "tv",
+      "check": "The page claims a result for everyone, like 'Every TV runs faster', when it was tested on one device or one setup.",
+      "fix": "Match the claim to the test. TV Detox says this Android TV went from about 370 MB to 600–650 MB of free memory, and results vary by device.",
+      "exception": "Make the broader claim only after testing across the devices or users it covers.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "A single test is used to claim every TV runs faster.",
+      "afterAlt": "A readout shows 600–650 MB free on the tested TV, up from about 370 MB.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-claim-bigger-than-the-test",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-claim-bigger-than-the-test-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-claim-bigger-than-the-test-after.webp"
+      }
+    },
+    {
+      "id": "a-stock-photo-as-evidence",
+      "category": "Trust",
+      "title": "A stock photo as evidence",
+      "project": "boo",
+      "check": "A stock portrait or placeholder person sits where the page should show the product working.",
+      "fix": "Show the product instead. Boo shows a Ghostty window with the command and the theme's colors.",
+      "exception": "A real photo helps when who the person is matters, like the maker or a named customer.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "A generic avatar sits above “Make Ghostty yours.”",
+      "afterAlt": "The terminal shows the theme command and eight matching colors.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#a-stock-photo-as-evidence",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/a-stock-photo-as-evidence-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/a-stock-photo-as-evidence-after.webp"
+      }
+    },
+    {
+      "id": "uneven-spacing",
+      "category": "Craft",
+      "title": "Uneven spacing",
+      "project": "wiki",
+      "check": "A summary sits closer to the next title than to its own, so you can't tell which text belongs to which item.",
+      "fix": "Keep each title and its summary tight, and put more space between items than inside them.",
+      "exception": "Extra space is fine as a deliberate pause before a new group.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Each summary is closer to the next heading than to its own.",
+      "afterAlt": "A divider separates the two title and summary groups.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#uneven-spacing",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/uneven-spacing-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/uneven-spacing-after.webp"
+      }
+    },
+    {
+      "id": "competing-borders-and-shadows",
+      "category": "Craft",
+      "title": "Competing borders and shadows",
+      "project": "boo",
+      "check": "Controls that do the same job use different borders, corners or shadows. One has a dashed outline, another has a heavy shadow.",
+      "fix": "Give peer items the same edge, corner and shadow. Boo's Theme, Prompt and Opacity cards share one style.",
+      "exception": "Use a different style when one item really is in a different state, like selected or disabled.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "Three controls use a thin border, dashed outline and heavy shadow.",
+      "afterAlt": "All three settings have matching keycaps and borders.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#competing-borders-and-shadows",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/competing-borders-and-shadows-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/competing-borders-and-shadows-after.webp"
+      }
+    },
+    {
+      "id": "faint-supporting-text",
+      "category": "Craft",
+      "title": "Faint supporting text",
+      "project": "tv",
+      "check": "A warning or requirement is easy to miss because the text fades into the background. Check whether normal-sized text meets a 4.5:1 contrast ratio.",
+      "fix": "Set anything that affects a decision in full-strength text. TV Detox puts its system-apps warning in dark text on a caution panel.",
+      "exception": "Dividers and decoration can be quiet. Anything someone needs to read has to be legible.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "A pale warning nearly disappears on a light surface.",
+      "afterAlt": "Dark text on yellow explains the risk before the recovery link.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#faint-supporting-text",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/faint-supporting-text-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/faint-supporting-text-after.webp"
+      }
+    },
+    {
+      "id": "accent-color-everywhere",
+      "category": "Craft",
+      "title": "Accent color everywhere",
+      "project": "wiki",
+      "check": "The accent color is on headings, labels, dividers and the button, so the main action no longer stands out.",
+      "fix": "Keep the strong accent for the main action and make the rest neutral. Wiki OS uses blue only on 'Open folder'.",
+      "exception": "Repeat the color when several items share one role, like every link in body text.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Blue headings, rules and labels compete with the blue action.",
+      "afterAlt": "Open folder is the only saturated blue element.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#accent-color-everywhere",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/accent-color-everywhere-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/accent-color-everywhere-after.webp"
+      }
+    },
+    {
+      "id": "one-tone-for-every-section",
+      "category": "Craft",
+      "title": "One tone for every section",
+      "project": "tv",
+      "check": "Benefits and warnings sit on the same background in the same style, so the switch from 'what you get' to 'be careful' is easy to miss.",
+      "fix": "Give the caution its own surface, an icon and a clear heading. TV Detox puts 'Before you start' on a dark band under the benefit.",
+      "exception": "One surface is fine for long reading where nothing needs to stand apart.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "The caution looks the same as the product benefit.",
+      "afterAlt": "A separate dark band marks the caution with a yellow warning symbol.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#one-tone-for-every-section",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/one-tone-for-every-section-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/one-tone-for-every-section-after.webp"
+      }
+    },
+    {
+      "id": "color-without-meaning",
+      "category": "Craft",
+      "title": "Color without meaning",
+      "project": "shorts",
+      "check": "Items get different background colors for no reason, so they look like different states when they aren't.",
+      "fix": "Use one neutral for items in the same state and color only the one that needs attention. Claude Shorts marks two steps done and highlights 'Review captions' as next.",
+      "exception": "Category colors work when they stay consistent and there's a key.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "Each editing step has an unrelated pastel background.",
+      "afterAlt": "The two finished steps are neutral and the next action is orange.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#color-without-meaning",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/color-without-meaning-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/color-without-meaning-after.webp"
+      }
+    },
+    {
+      "id": "copy-baked-into-artwork",
+      "category": "Craft",
+      "title": "Copy baked into artwork",
+      "project": "wiki",
+      "check": "The heading is baked into the artwork and shrinks with it. Check whether a visitor can select the words, translate them or enlarge them independently.",
+      "fix": "Keep headings as live text next to or over the artwork so they wrap at any width.",
+      "exception": "A logo can stay artwork if it has a text alternative.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "A scaled-down graphic makes the heading tiny.",
+      "afterAlt": "The heading wraps across three large lines beside the artwork.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#copy-baked-into-artwork",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/copy-baked-into-artwork-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/copy-baked-into-artwork-after.webp"
+      }
+    },
+    {
+      "id": "icons-picked-at-random",
+      "category": "Craft",
+      "title": "Icons picked at random",
+      "project": "boo",
+      "check": "The same icon, often a sparkle, sits next to unrelated items, or the icons have nothing to do with what each item does.",
+      "fix": "Pick a symbol that hints at each job and keep the text label. Boo uses a half-filled circle for Theme, a prompt sign for Prompt and bars for Opacity.",
+      "exception": "Use text alone when no symbol is clearly right.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "Three sparkles stand in for unrelated settings.",
+      "afterAlt": "A color wheel, prompt glyph and opacity bars distinguish the controls.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#icons-picked-at-random",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/icons-picked-at-random-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/icons-picked-at-random-after.webp"
+      }
+    },
+    {
+      "id": "every-section-flies-in",
+      "category": "Craft",
+      "title": "Every section flies in",
+      "project": "wiki",
+      "check": "Ordinary content fades or slides in on scroll or with staggered delays, so readers wait for text that could already be there.",
+      "fix": "Show content right away. Save motion for things the reader did, like opening a menu, and respect reduced-motion settings.",
+      "exception": "A short transition helps when it explains a change, like where a new panel came from.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "At 100 milliseconds two rows are still waiting to appear.",
+      "afterAlt": "All three note titles are available immediately.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#every-section-flies-in",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/every-section-flies-in-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/every-section-flies-in-after.webp"
+      }
+    },
+    {
+      "id": "desktop-stacked-on-a-phone",
+      "category": "Craft",
+      "title": "Desktop stacked on a phone",
+      "project": "shorts",
+      "check": "On a phone, the desktop columns stack in order and the main action ends up below every optional setting.",
+      "fix": "Put the main action right under the content on phones. Claude Shorts puts Export Short below the clip and groups the other controls under Options.",
+      "exception": "A straight stack works when the desktop order already matches the order people need on a phone.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "A phone screen shows five settings before the export action.",
+      "afterAlt": "Export Short sits below the clip with optional controls collapsed.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#desktop-stacked-on-a-phone",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/desktop-stacked-on-a-phone-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/desktop-stacked-on-a-phone-after.webp"
+      }
+    },
+    {
+      "id": "hard-coded-positions",
+      "category": "Craft",
+      "title": "Hard-coded positions",
+      "project": "wiki",
+      "check": "A badge or label is pinned with absolute positioning, so a longer title runs under it. Test with a title twice as long.",
+      "fix": "Give the badge its own row and let the title wrap below it.",
+      "exception": "Absolute positioning is fine for decoration that can never cover content.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "A fixed badge covers the end of a long title.",
+      "afterAlt": "The featured badge has its own line above the full title.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#hard-coded-positions",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/hard-coded-positions-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/hard-coded-positions-after.webp"
+      }
+    },
+    {
+      "id": "building-without-a-brief",
+      "category": "Process",
+      "title": "Building without a brief",
+      "project": "tv",
+      "check": "The first prompt asks for a layout, like 'a hero and three features', before saying who the page is for or what they need.",
+      "fix": "Name the audience, their question and the first action. Android TV owners want to know if TV Detox will work on their model, so start with compatibility.",
+      "exception": "A quick sketch is fine for working out an open question, as long as it doesn't become the page.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "The prompt asks for a hero and three features without context.",
+      "afterAlt": "A brief identifies TV owners, compatibility and the first action.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#building-without-a-brief",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/building-without-a-brief-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/building-without-a-brief-after.webp"
+      }
+    },
+    {
+      "id": "stopping-at-the-first-draft",
+      "category": "Process",
+      "title": "Stopping at the first draft",
+      "project": "wiki",
+      "check": "Only one design was made, so there's nothing to compare it with and no reason to think it's the right one.",
+      "fix": "Compare two directions against a real task. For finding a note by title, the index lets you scan the names without opening a graph node.",
+      "exception": "A standard component with a fixed job may need only one version.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "Only the first note layout is considered.",
+      "afterAlt": "An index and a graph are compared for finding notes by title.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#stopping-at-the-first-draft",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/stopping-at-the-first-draft-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/stopping-at-the-first-draft-after.webp"
+      }
+    },
+    {
+      "id": "designing-with-placeholder-copy",
+      "category": "Process",
+      "title": "Designing with placeholder copy",
+      "project": "shorts",
+      "check": "The design uses short placeholder text like 'clip.mp4' or lorem ipsum, so you never see what real content does to the layout.",
+      "fix": "Test with real, long content. A name like studio-recording-edited-vertical-final.mp4 should wrap without pushing the Export button out of view.",
+      "exception": "Placeholders are fine in early sketches if real content goes in before anyone approves the design.",
+      "source": "https://ansubkhan.com/blogs/claude-shorts",
+      "beforeAlt": "The export button falls off the edge with a long filename.",
+      "afterAlt": "The real filename wraps and the full export action stays visible.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#designing-with-placeholder-copy",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/designing-with-placeholder-copy-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/designing-with-placeholder-copy-after.webp"
+      }
+    },
+    {
+      "id": "reviewing-code-alone",
+      "category": "Process",
+      "title": "Reviewing code alone",
+      "project": "wiki",
+      "check": "The work is called done because types and the build pass, but nobody looked at the rendered page.",
+      "fix": "Open the page at phone and desktop widths and check wrapping, overflow and order. In Wiki OS, the 'Reading list' title only breaks onto two lines on the phone.",
+      "exception": "A refactor that doesn't change the output can rely on tests.",
+      "source": "https://ansubkhan.com/blogs/wiki-os",
+      "beforeAlt": "A passing build leaves the viewport check blank.",
+      "afterAlt": "A desktop and phone preview show the same title wrapping differently.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#reviewing-code-alone",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/reviewing-code-alone-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/reviewing-code-alone-after.webp"
+      }
+    },
+    {
+      "id": "vague-revision-requests",
+      "category": "Process",
+      "title": "Vague revision requests",
+      "project": "boo",
+      "check": "The revision prompt says 'make it better' or 'make it pop', so the agent has to guess what's wrong.",
+      "fix": "Identify the issue and the test. Try “The command blends into the paragraph. Give it a separate line and check that it fits on a phone.”",
+      "exception": "An open prompt is fine when you want a range of new ideas.",
+      "source": "https://ansubkhan.com/blogs/boo",
+      "beforeAlt": "The entire revision request is “Make it better.”",
+      "afterAlt": "The prompt identifies the hard-to-see command and a phone-width check.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#vague-revision-requests",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/vague-revision-requests-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/vague-revision-requests-after.webp"
+      }
+    },
+    {
+      "id": "copying-a-reference-literally",
+      "category": "Process",
+      "title": "Copying a reference literally",
+      "project": "tv",
+      "check": "The design copies a reference's layout and widgets even though the product works differently, like a file-browser tree for a TV launcher.",
+      "fix": "Adapt the principle to the product. TV Detox gives one app a bright outline so you can see the selection from the couch.",
+      "exception": "Reuse a standard control when it means the same thing, like a search box or tabs.",
+      "source": "https://ansubkhan.com/blogs/tv-detox",
+      "beforeAlt": "A folder tree puts TV apps inside a desktop file browser.",
+      "afterAlt": "A bright outline marks the selected app in a TV launcher.",
+      "url": "https://ansubkhan.com/blogs/ai-slop-websites#copying-a-reference-literally",
+      "images": {
+        "before": "https://ansubkhan.com/images/ai-slop-websites/copying-a-reference-literally-before.webp",
+        "after": "https://ansubkhan.com/images/ai-slop-websites/copying-a-reference-literally-after.webp"
+      }
+    }
+  ]
+}
